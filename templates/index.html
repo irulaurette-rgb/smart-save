@@ -1,0 +1,133 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section class="hero">
+    <div class="container hero-inner">
+        <div class="hero-copy">
+            <span class="pill">Save automatically. Live freely.</span>
+            <h1>Your mobile money saves for you, <span class="accent">every single day.</span></h1>
+            <p>BetterSave Today automatically deducts a small amount from your MTN MoMo or
+               Airtel Money and deposits it into your BPR, GT Bank or Equity Bank
+               account - no reminders, no missed weeks, no disturbance.</p>
+            <div class="hero-actions">
+                <a class="button button-primary" href="/signup">Start saving now</a>
+                <a class="button button-ghost" href="/partners">Our partners</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <img src="/static/img/hero-save.svg" alt="Money saved automatically from mobile money to the bank" />
+        </div>
+    </div>
+</section>
+
+<section class="found-section" id="found">
+    <div class="container">
+        <h2>Found Documents</h2>
+        <p>These items were reported as found. If any entry matches your missing document, please contact us or visit our branch to claim it.</p>
+        <div id="foundList" class="found-list"></div>
+        <div class="hero-trust">
+            <span><svg aria-hidden="true"><use href="#i-shield"/></svg> Bank partner protected</span>
+            <span><svg aria-hidden="true"><use href="#i-bolt"/></svg> 100% automatic</span>
+            <span><svg aria-hidden="true"><use href="#i-check"/></svg> Cancel anytime</span>
+        </div>
+    </div>
+</section>
+
+<section class="stats">
+    <div class="container stats-inner">
+        <div class="stat"><strong>3</strong><span>Partner banks</span></div>
+        <div class="stat"><strong>2</strong><span>Mobile money networks</span></div>
+        <div class="stat"><strong>0</strong><span>Missed savings</span></div>
+        <div class="stat"><strong>100%</strong><span>Automatic</span></div>
+    </div>
+</section>
+
+<section class="section how-section">
+    <div class="container">
+        <h2 class="section-title">How it works</h2>
+        <p class="section-sub">Three simple steps between you and a healthy saving habit.</p>
+        <div class="cards cards-3">
+            <article class="card">
+                <div class="card-icon"><svg aria-hidden="true"><use href="#i-user"/></svg></div>
+                <h3>1. Sign up</h3>
+                <p>Create your account with your mobile money number and your bank
+                   card details. It takes less than two minutes.</p>
+            </article>
+            <article class="card">
+                <div class="card-icon"><svg aria-hidden="true"><use href="#i-calendar"/></svg></div>
+                <h3>2. Choose your plan</h3>
+                <p>Pick an amount and how often to save - daily, weekly, or on a
+                   fixed day of the month.</p>
+            </article>
+            <article class="card">
+                <div class="card-icon"><svg aria-hidden="true"><use href="#i-bolt"/></svg></div>
+                <h3>3. We save for you</h3>
+                <p>Money moves automatically from mobile money into your bank
+                   account. You just watch your balance grow.</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="section features-section">
+    <div class="container">
+        <h2 class="section-title">Why Rwandans should choose BetterSave Today!</h2>
+        <p class="section-sub">Designed for the way we actually handle money in Rwanda.</p>
+        <div class="cards cards-3">
+            <article class="card">
+                <div class="card-icon"><svg aria-hidden="true"><use href="#i-coin"/></svg></div>
+                <h3>Works with your mobile money</h3>
+                <p>MTN MoMo and Airtel Money - the wallets everyone already has.</p>
+            </article>
+            <article class="card">
+                <div class="card-icon"><svg aria-hidden="true"><use href="#i-bank"/></svg></div>
+                <h3>Land in real bank accounts</h3>
+                <p>Your savings go straight to BPR, GT Bank or Equity Bank.</p>
+            </article>
+            <article class="card">
+                <div class="card-icon"><svg aria-hidden="true"><use href="#i-shield"/></svg></div>
+                <h3>Safe and transparent</h3>
+                <p>Every deduction is recorded with a reference number you can see.</p>
+            </article>
+            <article class="card">
+                <div class="card-icon"><svg aria-hidden="true"><use href="#i-bolt"/></svg></div>
+                <h3>No disturbance</h3>
+                <p>Automatic means no daily reminders, no willpower needed.</p>
+            </article>
+            <article class="card">
+                <div class="card-icon"><svg aria-hidden="true"><use href="#i-chart"/></svg></div>
+                <h3>Watch it grow</h3>
+                <p>A personal dashboard shows your balance and full history.</p>
+            </article>
+            <article class="card">
+                <div class="card-icon"><svg aria-hidden="true"><use href="#i-heart"/></svg></div>
+                <h3>Small amounts, big habit</h3>
+                <p>Even 100 RWF a day builds a real safety net over a year.</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="partners-strip">
+    <div class="container">
+        <p class="partners-label">Working together with Rwanda's trusted institutions</p>
+        <div class="partner-logos">
+            <img src="/static/img/badge-bpr.svg" alt="BPR Bank Rwanda" />
+            <img src="/static/img/badge-gtb.svg" alt="GT Bank Rwanda" />
+            <img src="/static/img/badge-equity.svg" alt="Equity Bank Rwanda" />
+            <img src="/static/img/badge-mtn.svg" alt="MTN MoMo" />
+            <img src="/static/img/badge-airtel.svg" alt="Airtel Money" />
+        </div>
+    </div>
+</section>
+
+<section class="cta-band">
+    <div class="container cta-inner">
+        <h2>Start building your future today.</h2>
+        <p>One signup. Automatic savings. A bank balance that grows while you live your life.</p>
+        <a class="button button-primary" href="/signup">Create your free account</a>
+    </div>
+</section>
+
+{% endblock %}

@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section class="page-hero page-hero-small">
+    <div class="container">
+        <span class="pill">Sign Up</span>
+        <h1>Create your <span class="accent">savings account</span></h1>
+        <p>Two minutes now, automatic saving forever after.</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <form id="signupForm" class="form-card" novalidate>
+            <div class="form-grid">
+                <label>Full name<span>*</span>
+                    <input type="text" id="fullName" placeholder="e.g. Uwase Alice" required />
+                </label>
+                <label>Email address<span>*</span>
+                    <input type="email" id="email" placeholder="you@example.com" required />
+                </label>
+                <label>Mobile money number<span>*</span>
+                    <input type="tel" id="phone" placeholder="0788xxxxxx or +250788xxxxxx" required />
+                </label>
+                <label>Mobile money provider<span>*</span>
+                    <select id="momoProvider" required>
+                        <option value="">Choose wallet</option>
+                        {% for code in momo.keys() %}
+                        <option value="{{ code }}">{{ code }}</option>
+                        {% endfor %}
+                    </select>
+                </label>
+                <label>Bank<span>*</span>
+                    <select id="bankName" required>
+                        <option value="">Choose bank</option>
+                        {% for code in banks.keys() %}
+                        <option value="{{ code }}">{{ code }}</option>
+                        {% endfor %}
+                    </select>
+                </label>
+                <label>Bank card number (printed on your card)<span>*</span>
+                    <input type="text" id="bankCardNumber" inputmode="numeric" maxlength="19"
+                           placeholder="13 - 19 digits" required />
+                </label>
+                <label>Password<span>*</span>
+                    <input type="password" id="password" minlength="8" placeholder="At least 8 characters" required />
+                </label>
+                <label>Confirm password<span>*</span>
+                    <input type="password" id="confirmPassword" minlength="8" placeholder="Repeat your password" required />
+                </label>
+            </div>
+            <button type="submit" class="button button-primary button-block">Create my account</button>
+            <p class="form-note">
+                <svg aria-hidden="true"><use href="#i-shield"/></svg>
+                Sandbox mode is on: no real money is deducted. Your details are stored
+                locally for this demo only.
+            </p>
+            <p class="form-switch">Already have an account? <a href="/login">Log in</a></p>
+        </form>
+    </div>
+</section>
+
+{% endblock %}

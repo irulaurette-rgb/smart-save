@@ -1,0 +1,92 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section class="page-hero">
+    <div class="container">
+        <span class="pill">Our Partners</span>
+        <h1>Trusted institutions, <span class="accent">one savings platform.</span></h1>
+        <p>Your money only ever moves between institutions you already trust.</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <h2 class="section-title">Banking partners</h2>
+        <p class="section-sub">Your savings land in one of these bank accounts.</p>
+        <div class="cards cards-3">
+            {% for code, info in banks.items() %}
+            {% if code == 'BPR' %}
+            <article class="card partner-card">
+                <img class="partner-badge" src="/static/img/badge-bpr.svg" alt="{{ info.name }}" />
+                <h3>{{ info.name }}</h3>
+                <p>A leading commercial bank serving Rwandans across the country
+                   with savings, loans and business banking.</p>
+            </article>
+            {% elif code == 'GT Bank' %}
+            <article class="card partner-card">
+                <img class="partner-badge" src="/static/img/badge-gtb.svg" alt="{{ info.name }}" />
+                <h3>{{ info.name }}</h3>
+                <p>A pan-African bank bringing international standards and
+                   digital banking to Rwanda.</p>
+            </article>
+            {% else %}
+            <article class="card partner-card">
+                <img class="partner-badge" src="/static/img/badge-equity.svg" alt="{{ info.name }}" />
+                <h3>{{ info.name }}</h3>
+                <p>Part of the Equity Group, focused on financial inclusion and
+                   growing with its customers.</p>
+            </article>
+            {% endif %}
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<section class="section momo-section">
+    <div class="container">
+        <h2 class="section-title">Mobile money partners</h2>
+        <p class="section-sub">Where the automatic deduction happens.</p>
+        <div class="cards cards-2">
+            {% for code, info in momo.items() %}
+            {% if code == 'MTN MoMo' %}
+            <article class="card partner-card">
+                <img class="partner-badge" src="/static/img/badge-mtn.svg" alt="{{ info.name }}" />
+                <h3>{{ info.name }}</h3>
+                <p>Rwanda's most popular mobile money wallet. Link your number and
+                   we deduct your saving automatically.</p>
+            </article>
+            {% else %}
+            <article class="card partner-card">
+                <img class="partner-badge" src="/static/img/badge-airtel.svg" alt="{{ info.name }}" />
+                <h3>{{ info.name }}</h3>
+                <p>Fast, reliable mobile money from Airtel Africa. Link your number
+                   and let your savings run automatically.</p>
+            </article>
+            {% endif %}
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container note-card">
+        <svg aria-hidden="true"><use href="#i-shield"/></svg>
+        <div>
+            <h3>How the integration works</h3>
+            <p>The app is currently in <strong>sandbox (test) mode</strong>: every
+               deduction and transfer is simulated with reference numbers so you can
+               try the full flow safely. Going live requires official API connections
+               to each provider plus regulatory approval - see the README for details.</p>
+        </div>
+    </div>
+</section>
+
+<section class="cta-band">
+    <div class="container cta-inner">
+        <h2>Ready to save with Rwanda's best?</h2>
+        <a class="button button-primary" href="/signup">Create your account</a>
+    </div>
+</section>
+
+{% endblock %}

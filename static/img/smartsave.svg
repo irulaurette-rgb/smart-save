@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 440" role="img" aria-label="Money flows automatically from a mobile phone into a piggy bank and then to a bank">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#12294a"/>
+      <stop offset="1" stop-color="#0b1b33"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd35c"/>
+      <stop offset="1" stop-color="#d99b00"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#12b886"/>
+      <stop offset="1" stop-color="#0d8f68"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="10" width="500" height="420" rx="38" fill="url(#bg)" stroke="#1f3a63" stroke-width="2"/>
+  <!-- small floating coins -->
+  <circle cx="440" cy="70" r="22" fill="url(#gold)"/>
+  <circle cx="440" cy="70" r="10" fill="#0b1b33"/>
+  <circle cx="86" cy="120" r="16" fill="url(#gold)" opacity="0.9"/>
+  <circle cx="86" cy="120" r="7" fill="#0b1b33"/>
+  <!-- phone (mobile money) -->
+  <g transform="rotate(-10 150 300)">
+    <rect x="96" y="180" width="118" height="232" rx="24" fill="#0e1e3c" stroke="#9fb0c9" stroke-opacity="0.4" stroke-width="3"/>
+    <rect x="112" y="200" width="86" height="150" rx="14" fill="#12294a"/>
+    <text x="155" y="252" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="800" fill="#f5b301" text-anchor="middle">RWF</text>
+    <line x1="126" y1="284" x2="184" y2="284" stroke="#9fb0c9" stroke-opacity="0.4" stroke-width="4" stroke-linecap="round"/>
+    <line x1="126" y1="300" x2="184" y2="300" stroke="#9fb0c9" stroke-opacity="0.4" stroke-width="4" stroke-linecap="round"/>
+    <line x1="126" y1="316" x2="170" y2="316" stroke="#9fb0c9" stroke-opacity="0.4" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="155" cy="388" r="6" fill="#9fb0c9"/>
+  </g>
+  <!-- dashed flow arrow phone -> piggy -->
+  <path d="M225 300 Q280 250 295 235" fill="none" stroke="#12b886" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round" marker-end="url(#arrow1)"/>
+  <defs>
+    <marker id="arrow1" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0 0 L7 3 L0 6 z" fill="#12b886"/>
+    </marker>
+  </defs>
+  <!-- piggy bank -->
+  <g>
+    <path d="M330 250 h10 a38 38 0 0 1 76 0 h10 v18 h-96 z" fill="url(#gold)"/>
+    <ellipse cx="382" cy="260" rx="42" ry="30" fill="url(#gold)"/>
+    <path d="M348 244 q-14 -20 4 -26" fill="none" stroke="#d99b00" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="404" cy="252" r="5" fill="#0b1b33"/>
+    <path d="M340 288 l-6 18 M424 288 l6 18 M350 288 l-2 12 M414 288 l2 12" stroke="#d99b00" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="398" cy="260" r="9" fill="#0b1b33" opacity="0.85"/>
+  </g>
+  <!-- dashed flow arrow piggy -> bank -->
+  <path d="M432 290 Q455 300 440 330" fill="none" stroke="#f5b301" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round" marker-end="url(#arrow2)"/>
+  <defs>
+    <marker id="arrow2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0 0 L7 3 L0 6 z" fill="#f5b301"/>
+    </marker>
+  </defs>
+  <!-- bank building -->
+  <g>
+    <rect x="320" y="252" width="150" height="120" rx="10" fill="#0e1e3c" stroke="#9fb0c9" stroke-opacity="0.45" stroke-width="3"/>
+    <path d="M330 262 L395 225 L460 262 Z" fill="url(#teal)"/>
+    <line x1="360" y1="262" x2="360" y2="360" stroke="#9fb0c9" stroke-opacity="0.45" stroke-width="3"/>
+    <line x1="430" y1="262" x2="430" y2="360" stroke="#9fb0c9" stroke-opacity="0.45" stroke-width="3"/>
+    <line x1="320" y1="372" x2="470" y2="372" stroke="#9fb0c9" stroke-opacity="0.45" stroke-width="3"/>
+    <rect x="368" y="300" width="54" height="40" rx="6" fill="url(#gold)"/>
+  </g>
+</svg>

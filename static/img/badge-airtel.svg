@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Airtel Money">
+  <rect width="120" height="120" rx="24" fill="#e40000"/>
+  <text x="60" y="66" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="800" fill="#ffffff" text-anchor="middle">Airtel</text>
+  <text x="60" y="90" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffd9d9" text-anchor="middle">Money</text>
+</svg>

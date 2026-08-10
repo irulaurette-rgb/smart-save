@@ -1,0 +1,77 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section class="dash-hero">
+    <div class="container">
+        <div class="dash-topline">
+            <h1 id="dashGreeting">Muraho!</h1>
+            <span id="testModeBadge" class="badge badge-test hidden">SANDBOX MODE - simulated money</span>
+        </div>
+        <p id="dashProfile" class="muted"></p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="dash-grid">
+
+            <!-- Balance -->
+            <div class="dash-main">
+                <div class="balance-card">
+                    <div class="balance-icon"><svg aria-hidden="true"><use href="#i-coin"/></svg></div>
+                    <div>
+                        <p class="balance-label">Total saved (sandbox)</p>
+                        <p class="balance-value" id="dashBalance">0 RWF</p>
+                    </div>
+                </div>
+
+                <!-- Recent transactions -->
+                <div class="panel">
+                    <h2>Recent transactions</h2>
+                    <div class="table-wrap">
+                        <table class="table" id="txTable">
+                            <thead>
+                                <tr><th>Date</th><th>Amount</th><th>Status</th><th>References</th></tr>
+                            </thead>
+                            <tbody id="txBody">
+                                <tr><td colspan="4" class="muted">Loading...</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Side panel -->
+            <aside class="dash-side">
+                <div class="panel">
+                    <h2>Your plans</h2>
+                    <ul class="plan-list" id="planList">
+                        <li class="muted">Loading...</li>
+                    </ul>
+                    <form id="planForm" class="plan-form" novalidate>
+                        <label>Amount (RWF)
+                            <input type="number" id="planAmount" min="100" step="100" placeholder="e.g. 1000" required />
+                        </label>
+                        <label>Frequency
+                            <select id="planFrequency">
+                                <option value="daily">Daily</option>
+                                <option value="weekly">Weekly</option>
+                                <option value="monthly">Monthly</option>
+                            </select>
+                        </label>
+                        <label id="dayOfMonthWrap" class="hidden">Day of month
+                            <input type="number" id="planDayOfMonth" min="1" max="31" placeholder="1 - 31" />
+                        </label>
+                        <button type="submit" class="button button-primary button-block">Create plan</button>
+                    </form>
+                    <button id="runSavings" class="button button-gold button-block">Run test deduction</button>
+                    <p class="form-note">Runs one automatic saving for every active plan
+                       (mobile money -> bank, simulated in sandbox mode).</p>
+                </div>
+            </aside>
+        </div>
+    </div>
+</section>
+
+{% endblock %}
